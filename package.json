@@ -1,0 +1,16 @@
+{
+  "name": "site-wrapper",
+  "private": true,
+  "scripts": {
+    "configure":     "node configure.js",
+    "build":         "node configure.js && cargo tauri build",
+    "build:linux":   "node configure.js && APPIMAGE_EXTRACT_AND_RUN=1 NO_STRIP=1 cargo tauri build --bundles appimage && find src-tauri/target/release/bundle/appimage -maxdepth 1 -name '*.AppDir' -type d -exec rm -rf {} +",
+    "build:windows": "node configure.js && cargo tauri build --bundles nsis,msi",
+    "build:macos":   "node configure.js && cargo tauri build --bundles dmg,app",
+    "dev":           "node configure.js && cargo tauri dev",
+    "icons":         "cargo tauri icon icons/icon1024.png"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

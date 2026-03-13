@@ -1,0 +1,12 @@
+# Rust / Cargo
+src-tauri/target/
+Cargo.lock
+
+# Node
+node_modules/
+
+# Tauri generated
+src-tauri/gen/
+
+# Secrets / local overrides — commit config.example.json instead
+config.json

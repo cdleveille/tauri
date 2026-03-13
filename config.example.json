@@ -1,0 +1,11 @@
+{
+  "appName": "My App",
+  "identifier": "com.example.myapp",
+  "version": "0.1.0",
+  "url": "https://example.com",
+  "windowWidth": 1280,
+  "windowHeight": 800,
+  "resizable": true,
+  "description": "My App powered by Tauri",
+  "category": "Utility"
+}
